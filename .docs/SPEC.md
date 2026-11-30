@@ -29,8 +29,8 @@
   - Legal: Section 42 non-profit (Lahore), charity registration before fundraising
 - **Partners** (`docs/21`, `docs/partners/`)
   - University partnerships: Studio Fellows, workshops, events, final-year projects
-  - Lahore Garrison University: proposal, draft pilot agreement
-- **Creators** (`docs/creators/<handle>/`): proposal + growth plan each
+  - Lahore Garrison University: proposal (draft pilot letter is internal, in `.local/`)
+- **Creators** (`docs/creators/<handle>/`): proposal each (growth plans are internal, in `.local/`)
   - Rohail Sarfraz
 - **Curriculum proposal** (`docs/curriculum/`): AI-era software engineering degree, any university
   - Seven papers: main paper, course outlines, job-ready skills, infrastructure, industry partnership, shared tooling, faculty video programme
@@ -39,5 +39,5 @@
 - **Research** (`docs/research/`): education YouTube landscape, Pakistan education context
 - **Rules**
   - One topic per file, numbered in reading order
-  - Docs state the working position; undecided questions only in `docs/open-questions.md`
+  - Docs state the working position; undecided questions only in the internal open-questions list (`.local/`); curriculum papers keep their own Open items
   - Dates in full (30 Sep 2026)

@@ -153,4 +153,4 @@ flowchart LR
 
 Until step 5 is done, the studio **accepts no money**: no donations, no "support the team" button, no fundraising posts. Everything else (creators, volunteers, credits, tools, the Meet the team pages and thank-you notes) runs as planned, because none of it involves money.
 
-Points still to be confirmed with a lawyer or tax adviser are tracked in [open-questions.md](open-questions.md).
+Points still to be confirmed with a lawyer or tax adviser are tracked in the internal open-questions list.

@@ -15,7 +15,6 @@ This folder is the planning half of the repo. Platform code will live alongside 
 | [05-control-panel.md](05-control-panel.md) | Design for our internal platform: sign-up, pledges, hour and work tracking, challenges | Core team, future developers |
 | [06-technology.md](06-technology.md) | Tools and platforms we could build for creators, teachers and students | Core team, future developers |
 | [07-roadmap.md](07-roadmap.md) | Stages, gates, and the next 30 days | Core team |
-| [open-questions.md](open-questions.md) | Every undecided question in one place, with working positions | Founder (internal) |
 | [08-public-ledger.md](08-public-ledger.md) | How every rupee in and out, and every budget, is published | Everyone, especially supporters |
 | [09-paid-experts.md](09-paid-experts.md) | The paid track: vetting, rates, hiring, who pays | Core team, creators, experts |
 | [10-learning-in-the-ai-era.md](10-learning-in-the-ai-era.md) | What's still worth learning when AI has the answers; the curiosity ladder | Everyone |
@@ -48,7 +47,7 @@ This folder is the planning half of the repo. Platform code will live alongside 
 
 | Creator | Docs |
 | --- | --- |
-| Rohail Sarfraz ([@rohail.sarfraz](https://www.instagram.com/rohail.sarfraz/)) | [Proposal to present](creators/rohail-sarfraz/proposal.md) · [Growth and systems plan](creators/rohail-sarfraz/growth-plan.md) |
+| Rohail Sarfraz ([@rohail.sarfraz](https://www.instagram.com/rohail.sarfraz/)) | [Proposal to present](creators/rohail-sarfraz/proposal.md) |
 
 ## Partners
 
@@ -56,11 +55,13 @@ How partner folders are organised: [partners/README.md](partners/README.md).
 
 | Partner | Docs |
 | --- | --- |
-| Lahore Garrison University | [Proposal](partners/lahore-garrison-university/proposal.md) · [Draft pilot letter of intent](partners/lahore-garrison-university/pilot-agreement-draft.md) |
+| Lahore Garrison University | [Proposal](partners/lahore-garrison-university/proposal.md) |
 
 ## Conventions
 
 - One topic per file, numbered in reading order.
-- Every creator gets a folder under `creators/<handle>/` with a `proposal.md` and a `growth-plan.md`.
-- Docs state the current working position. Undecided questions live only in [open-questions.md](open-questions.md), never inside the other docs.
+- Every creator gets a folder under `creators/<handle>/` with a `proposal.md`.
+- Internal material (open questions, growth plans, draft agreements, founder notes) lives in the git-ignored `.local/` folder, never in this public repo.
+- Docs state the current working position. Undecided questions are kept in the internal open-questions list, never inside the other docs.
+- Exception: the curriculum papers in `curriculum/` keep their own Open items checklists.
 - Dates are written in full (e.g. 30 Sep 2026).

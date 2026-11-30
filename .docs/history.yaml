@@ -15,3 +15,19 @@
 - at: 2026-10-27 00:55
   topic: lead
   did: lead handover to fresh @edu; wrote `.docs/SPEC.md`, started this log
+- at: 2026-12-01 00:55
+  topic: branches
+  decided: 'hub #217: master renamed to prod; dev and staging created; dev is default; Pages serves prod'
+- at: 2026-12-01 00:55
+  topic: prs
+  decided: 'hub #216: audit PRs go into dev; #4, #5, #6 merged, #3 closed'
+- at: 2026-12-01 00:55
+  topic: history
+  decided: 'hub #219: history kept in .docs/history.yaml via devd; HISTORY.md converted'
+- at: 2026-12-01 00:55
+  topic: internal-docs
+  decided: 'hub #215: open-questions, the Rohail growth plan and the LGU draft letter moved to .local/ (git-ignored); git
+    history not rewritten'
+- at: 2026-12-01 00:55
+  topic: conventions
+  decided: 'hub #218: curriculum papers keep their own Open items checklists'

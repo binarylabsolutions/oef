@@ -110,7 +110,7 @@ Because our contributors are volunteers, everything must happen well in advance.
 | **Greenlit ideas with approach research** | 30+ | Writers never wait for ideas |
 | **Total in the pipeline** | **60+ videos** | About 15 weeks of content somewhere in the system |
 
-The pilot starts smaller (8 ready to publish, per [Rohail's plan](creators/rohail-sarfraz/growth-plan.md)) and grows toward these targets.
+The pilot starts smaller (8 ready to publish) and grows toward these targets.
 
 | Status of "Ready to publish" | Meaning | PM action |
 | --- | --- | --- |

@@ -24,8 +24,6 @@ We'd like you to be the first creator of the Open Education Studio: a non-profit
 | Weekly numbers and a monthly review | Know exactly what works and do more of it |
 | Bring in collabs with other education creators | Grow faster together |
 
-Details are in the [growth and systems plan](growth-plan.md).
-
 ## What we ask in return
 
 1. **Credit the team.** Every reel made with studio help names the people who worked on it, in the caption.
