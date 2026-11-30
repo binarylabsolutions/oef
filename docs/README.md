@@ -52,6 +52,8 @@ This folder is the planning half of the repo. Platform code will live alongside 
 
 ## Partners
 
+How partner folders are organised: [partners/README.md](partners/README.md).
+
 | Partner | Docs |
 | --- | --- |
 | Lahore Garrison University | [Proposal](partners/lahore-garrison-university/proposal.md) · [Draft pilot letter of intent](partners/lahore-garrison-university/pilot-agreement-draft.md) |

@@ -4,4 +4,4 @@ Each partner organisation gets a folder with its own proposal and agreement. The
 
 | Partner | Type | Docs |
 | --- | --- | --- |
-| Lahore Garrison University | University | [Proposal](lahore-garrison-university/proposal.md) · [Draft pilot agreement](lahore-garrison-university/pilot-agreement-draft.md) |
+| Lahore Garrison University | University | [Proposal](lahore-garrison-university/proposal.md) · [Draft pilot letter of intent](lahore-garrison-university/pilot-agreement-draft.md) |
