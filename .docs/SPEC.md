@@ -18,6 +18,8 @@
 - **Platform design** (`docs/05`, `06`)
   - Control panel: off-the-shelf tools first; flows for sign-up, pledges, tasks, hours, quality, credits, content workflow, PM
   - Technology for creators, teachers, students
+- **Teacher assessment tool** (`docs/22`): recorded idea, not scheduled
+  - MCQ bank, test variants, print + phone-scan marking, online tests
 - **Strategy** (`docs/07`, `11`–`13`)
   - Lane: Urdu curiosity content; link to lesson libraries, don't duplicate
   - Publish on TikTok, YouTube (Shorts + long), Facebook, Instagram, WhatsApp channels

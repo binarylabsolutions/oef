@@ -29,6 +29,7 @@ This folder is the planning half of the repo. Platform code will live alongside 
 | [19-supporting-the-team.md](19-supporting-the-team.md) | "Meet the team" pages, thank-you notes, and the monthly contributor fund (no money to the studio) | Everyone, especially supporters |
 | [20-legal-and-payments.md](20-legal-and-payments.md) | Registering the non-profit, charity and tax rules, foreign money, paying people, payment options, the automatic ledger, costs and timeline | Founder, core team |
 | [21-university-partnerships.md](21-university-partnerships.md) | How we partner with universities: the exchange, Studio Fellows programme, workshops, events, final-year projects | Core team, university partners |
+| [22-teacher-assessment-tool.md](22-teacher-assessment-tool.md) | The first teacher tool: MCQ bank, test variants, print and phone-scan marking, online tests; roadmap and task list | Core team, future developers |
 
 ## Curriculum
 

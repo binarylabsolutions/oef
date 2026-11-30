@@ -31,3 +31,9 @@
 - at: 2026-12-01 00:55
   topic: conventions
   decided: 'hub #218: curriculum papers keep their own Open items checklists'
+- at: 2026-12-01 01:23
+  topic: teacher-assessment
+  did: added docs/22 teacher assessment tool; docs/06 and README updated
+  decided: recorded idea, not scheduled
+  refs:
+    task: 550

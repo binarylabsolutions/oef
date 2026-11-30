@@ -30,7 +30,7 @@ Tools and platforms we could build to lighten the load for creators, teachers an
 | --- | --- | --- | --- |
 | Lecture prep brief | Topic + grade in, a 1-page brief out: key points, common mistakes, 3 analogies, a simple demo, 5 check questions | Claude Project with expert teachers' notes | 3 days |
 | 10-minute recap videos | Teacher-facing recaps per topic ("how to teach X"), not student lessons | Made by studio creators and contributors | Ongoing |
-| Test builder + class sharing | Build a test, share a link, students take it on their phones, auto-graded results | Claude to draft questions + Google Forms quiz mode | 2 days |
+| Test builder + scan marking | MCQ bank, shuffled variants, print answer sheets and mark them by phone camera, or share online; see [22-teacher-assessment-tool.md](22-teacher-assessment-tool.md) | Own PWA (scan mode can't be done no-code); phase 0 tests scanning on cheap phones | Phases, see doc 22 |
 | Worksheet and homework generator | Board-aligned practice at 3 difficulty levels, with answer key | Claude Project + templates | 3 days |
 | Analogy and demo bank | Searchable bank of the best everyday analogies and cheap demos per concept | Shared sheet, then a small site | 1 week |
 | Lesson kits | Slides + worksheet + quiz + recap video per topic, free to download | Drive folder per topic | Ongoing |
@@ -63,9 +63,9 @@ The long-term platform is a **free, tagged content library** that creator videos
 | Priority | Build | Why first |
 | --- | --- | --- |
 | Now (pilot) | Script assistant, caption + credit writer, analytics digest | Saves our pilot creator time from week 1 |
-| Next | Test builder (Forms), lecture prep brief, daily science question | No-code tests of the teacher and student ideas |
+| Next | Teacher assessment tool ([doc 22](22-teacher-assessment-tool.md)), lecture prep brief, daily science question | The test tool is built as real code: print + phone scan has no no-code version |
 | Later | Ask a question, content library, worksheet generator | Needs contributors and content volume first |
-| Much later | Our own teacher platform app | Only if the no-code versions show real, repeat use |
+| Much later | The wider teacher platform (gradebook, attendance, parent messages) | Grows out of the assessment tool once teachers use it |
 
 **Validation rule:** a tool graduates from no-code to real code only when at least 100 teachers or students use it for a month.
 
