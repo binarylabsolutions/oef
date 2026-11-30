@@ -2,7 +2,7 @@
 
 - **What it is:** planning docs for a non-profit studio ("Open Education Studio", working name; motto "Ilm sab ke liye")
   - Gives Pakistani education creators a free backend: volunteer contributors, tools, systems
-  - Repo: `binarylabsolutions/oef`; docs only, platform code later; GitHub Pages serves `master`
+  - Repo: `binarylabsolutions/oef`; docs only, platform code later; branches `dev` → `staging` → `prod`; GitHub Pages serves `prod`
 - **Foundations** (`docs/01`–`03`, `10`)
   - Vision, mission, 10-year goals (by 2036)
   - Charter: seven tenets (free forever, credit everyone + disclose AI, own mistakes, teach don't sell, open by default, free to leave, respect time)
@@ -34,7 +34,7 @@
   - Rohail Sarfraz
 - **Curriculum proposal** (`docs/curriculum/`): AI-era software engineering degree, any university
   - Seven papers: main paper, course outlines, job-ready skills, infrastructure, industry partnership, shared tooling, faculty video programme
-  - Board deck: `board-deck.html` (11 slides, arrow keys, F fullscreen)
+  - Board deck: `board-deck.html` (cover + 11 slides, arrow keys, F fullscreen)
     - Live: https://binarylabsolutions.github.io/oef/docs/curriculum/board-deck.html
 - **Research** (`docs/research/`): education YouTube landscape, Pakistan education context
 - **Rules**

@@ -1,0 +1,17 @@
+# History: what the operator asked and what was decided. One entry per important message.
+# Written by `devd history add` (appended, validated); read with `devd history list --topic T`.
+- at: 2026-10-25 22:32
+  topic: curriculum
+  asked: PR docs/se-curriculum → master
+  did: 'merged PR #1'
+- at: 2026-10-25 22:41
+  topic: deck
+  asked: board deck as HTML in repo
+  did: '`docs/curriculum/board-deck.html`, merged PR #2'
+- at: 2026-10-25 23:03
+  topic: deck
+  asked: GitHub Pages from master
+  did: enabled; deck live on github.io
+- at: 2026-10-27 00:55
+  topic: lead
+  did: lead handover to fresh @edu; wrote `.docs/SPEC.md`, started this log
