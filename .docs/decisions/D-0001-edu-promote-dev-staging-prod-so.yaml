@@ -1,0 +1,35 @@
+# Decision D-0001: written by `devd decide`, validated on every write.
+id: D-0001
+title: 'edu: promote dev → staging → prod so Pages drops the 3 internal docs?'
+status: accepted
+created: '2026-12-02'
+updated: '2026-12-02'
+decided_by: operator
+tags:
+- from-ask
+systems:
+- edu
+difficulty: medium
+blast_radius: large
+impact: large
+problem: 'edu: docs repo binarylabsolutions/oef. Hub #215–#219 applied on dev: branches renamed (master→prod, dev default,
+  Pages on prod), PRs #4–#6 merged, internal docs moved to .local/. Pages serves prod, so the 3 internal docs stay public
+  until prod gets dev.'
+options:
+- id: a
+  summary: 'Promote now: fast-forward staging and prod to dev'
+  pros: []
+  cons: []
+- id: b
+  summary: 'Wait: internal docs stay public'
+  pros: []
+  cons: []
+chosen: a
+why: 'Answered by operator: Promote now: fast-forward staging and prod to dev'
+reversible: true
+caveats:
+- Removes open-questions, Rohail growth plan, LGU draft letter from the public site.
+- Public Pages site. Deck unchanged. Old commits still hold the files (history not rewritten).
+links:
+  ask: 237
+  asked_by: edu-auditor
